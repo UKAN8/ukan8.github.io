@@ -73,6 +73,23 @@ h1{font-family:'Paperlogy',sans-serif;font-weight:800;font-size:clamp(34px,8.4vw
 @media (min-width:760px){.chips{grid-template-columns:repeat(4,1fr)}}
 
 
+/* 겨울 개강 */
+.open{margin-top:16px;padding:26px 22px;border-radius:18px;background:var(--card);color:var(--cink)}
+.open .k{font-size:12px;font-weight:700;letter-spacing:.12em;color:#8a7a4f}
+.open h2{font-family:'Paperlogy',sans-serif;font-weight:700;font-size:20px;margin-top:6px}
+.open .note{font-size:13.5px;color:var(--csub);margin-top:4px}
+.subj{display:grid;grid-template-columns:1fr;gap:12px;margin-top:18px}
+.sj{border:1px solid #ddd6c6;border-radius:14px;padding:16px 16px 6px;background:#fbf9f4}
+.sj h3{font-family:'Paperlogy',sans-serif;font-weight:700;font-size:18px;display:flex;align-items:baseline;gap:8px}
+.sj h3 em{font-style:normal;font-family:'Pretendard',sans-serif;font-size:12px;font-weight:600;color:#8a7a4f;letter-spacing:.06em}
+.ln{display:grid;grid-template-columns:76px 1fr;gap:4px 12px;padding:10px 0;border-top:1px dashed #ddd6c6;font-size:14px}
+.sj h3+.ln{border-top:0;margin-top:4px}
+.ln .d{font-weight:800;color:#173f38;white-space:nowrap}
+.ln .w{color:#2c3834}
+.ln .w small{display:block;color:var(--csub);font-size:12.5px}
+.sj.tbd .w{color:var(--csub)}
+@media (min-width:760px){.subj{grid-template-columns:repeat(2,1fr)}}
+
 footer{margin:46px 0 0;padding:26px 0 calc(34px + env(safe-area-inset-bottom));border-top:1px solid var(--line);
   color:var(--mute);font-size:13px}
 footer b{color:var(--sub);font-weight:600}
@@ -133,6 +150,31 @@ footer b{color:var(--sub);font-weight:600}
   </div>
 </section>
 
+
+<section class="open">
+  <div class="k">WINTER 2026</div>
+  <h2>겨울 개강 안내</h2>
+  <p class="note">기말 끝나고 새 학년 과목이 열려요. 반별 시간표는 담당 선생님께 확인해 주세요.</p>
+  <div class="subj">
+    <div class="sj">
+      <h3>대수<em>새 고2</em></h3>
+      <div class="ln"><span class="d">12/21 월</span><span class="w">정규 · 월·수·금<small>박유강 반</small></span></div>
+    </div>
+    <div class="sj">
+      <h3>확률과 통계<em>새 고3 · 새 고2</em></h3>
+      <div class="ln"><span class="d">12/22 화</span><span class="w">새 고3 정규 · 화·목·토<small>박유강 반</small></span></div>
+      <div class="ln"><span class="d">1/16 토</span><span class="w">새 고2 윈터특강 · 토·일<small>박유강 반 · 태성고 대상</small></span></div>
+    </div>
+    <div class="sj">
+      <h3>미적분2<em>새 고3</em></h3>
+      <div class="ln"><span class="d">1/12 화</span><span class="w">윈터특강 · 화·목<small>박유강 반</small></span></div>
+    </div>
+    <div class="sj tbd">
+      <h3>기하<em>새 고3</em></h3>
+      <div class="ln"><span class="d">추후 안내</span><span class="w">개강 일정이 정해지면 이 페이지에 올려요</span></div>
+    </div>
+  </div>
+</section>
 
 <footer>
   <b>필탑학원 고등수학과</b><br>
