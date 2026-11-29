@@ -71,6 +71,14 @@ h1{font-family:'Paperlogy',sans-serif;font-weight:800;font-size:clamp(34px,8.4vw
 .chip b{display:block;font-size:15px}
 .chip span{display:block;font-size:13px;color:var(--sub);margin-top:2px}
 @media (min-width:760px){.chips{grid-template-columns:repeat(4,1fr)}}
+.chip.hl{border-color:var(--accent);background:rgba(201,185,143,.10)}
+.chip.hl b{color:var(--accent)}
+.clinic{margin-top:10px;border:1px solid var(--line);border-radius:12px;padding:4px 14px}
+.cr{display:grid;grid-template-columns:64px 1fr;gap:10px;padding:11px 0;font-size:14px}
+.cr+.cr{border-top:1px dashed var(--line)}
+.cr b{color:var(--accent);font-weight:700}
+.cr span{color:var(--sub)}
+
 
 
 /* 겨울 개강 */
@@ -140,13 +148,17 @@ footer b{color:var(--sub);font-weight:600}
 </div>
 
 <section class="common">
-  <h2>모든 반이 같이 돌아가는 시스템</h2>
-  <p>교재는 선생님별 시그니처 교재로, 관리 시스템은 고등수학과 전체가 함께 써요.</p>
+  <h2>필탑수학 공통 시스템</h2>
+  <p>교재는 선생님별 시그니처 교재로, 관리 시스템은 모든 반이 똑같이 함께 써요.</p>
   <div class="chips">
     <div class="chip"><b>리뷰테스트</b><span>지난 수업 바로 점검</span></div>
     <div class="chip"><b>개별과제</b><span>학생별로 다른 과제</span></div>
-    <div class="chip"><b>주간고사</b><span>주말마다 실전 감각</span></div>
-    <div class="chip"><b>기출 수집</b><span>수도권 학교 매일 밤</span></div>
+    <div class="chip"><b>주간고사</b><span>매주 실전 감각</span></div>
+    <div class="chip hl"><b>클리닉실</b><span>매일 운영</span></div>
+  </div>
+  <div class="clinic">
+    <div class="cr"><b>오프라인</b><span>평일 저녁 · 주말 오후, 클리닉실에서 조교 선생님께 바로 질문해요</span></div>
+    <div class="cr"><b>온라인</b><span>모르는 문제를 사진으로 올리면 조교 선생님이 손풀이로 답해 줘요</span></div>
   </div>
 </section>
 
@@ -157,6 +169,13 @@ footer b{color:var(--sub);font-weight:600}
   <p class="note">기말 끝나고 새 학년 과목이 열려요. 반별 시간표는 담당 선생님께 확인해 주세요.</p>
   <div class="subj">
     <div class="sj">
+      <h3>공통수학1 · 2<em>예비고1</em></h3>
+      <div class="ln"><span class="d">12/1 화</span><span class="w">공통수학1 심화반 · 화·목·토<small>박유강 반</small></span></div>
+      <div class="ln"><span class="d">12/1 화</span><span class="w">예비고1M 공통수학1 · 화·목·토<small>송다부 반</small></span></div>
+      <div class="ln"><span class="d">12/2 수</span><span class="w">공통수학1 · 월·수·금<small>안규진 반</small></span></div>
+      <div class="ln"><span class="d">1/12 화</span><span class="w">공통수학2 윈터특강 · 화·목·토<small>박유강 반</small></span></div>
+    </div>
+    <div class="sj">
       <h3>대수<em>새 고2</em></h3>
       <div class="ln"><span class="d">12/21 월</span><span class="w">정규 · 월·수·금<small>박유강 반</small></span></div>
       <div class="ln"><span class="d">12/21 월</span><span class="w">고2B 정규 · 월·수·금<small>송다부 반</small></span></div>
@@ -164,10 +183,15 @@ footer b{color:var(--sub);font-weight:600}
       <div class="ln"><span class="d">추후 안내</span><span class="w">2Z 정규 · 시간 확인 중<small>안규진 반</small></span></div>
     </div>
     <div class="sj">
+      <h3>미적분1<em>새 고2</em></h3>
+      <div class="ln"><span class="d">1/11 월</span><span class="w">윈터특강 · 월·수·금<small>박유강 반</small></span></div>
+    </div>
+    <div class="sj">
       <h3>확률과 통계<em>새 고3 · 새 고2</em></h3>
+      <div class="ln"><span class="d">12/21 월</span><span class="w">고3MZ 정규 · 월·수·금<small>송다부 반</small></span></div>
       <div class="ln"><span class="d">12/22 화</span><span class="w">새 고3 정규 · 화·목·토<small>박유강 반</small></span></div>
-      <div class="ln"><span class="d">1/16 토</span><span class="w">새 고2 윈터특강 · 토·일<small>박유강 반 · 태성고 대상</small></span></div>
       <div class="ln"><span class="d">12/22 화</span><span class="w">3확통 정규 · 화·목·토<small>안규진 반</small></span></div>
+      <div class="ln"><span class="d">1/16 토</span><span class="w">새 고2 윈터특강 · 토·일<small>박유강 반 · 태성고 대상</small></span></div>
     </div>
     <div class="sj">
       <h3>미적분2<em>새 고3</em></h3>
