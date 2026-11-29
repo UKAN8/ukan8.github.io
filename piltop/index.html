@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>필탑 고등수학과 · 선생님별 수업 안내</title>
+<meta name="description" content="필탑학원 고등수학과 — 박유강 · 송다부 · 안규진 선생님 반별 수업 안내">
+<meta property="og:title" content="필탑 고등수학과 · 선생님별 수업 안내">
+<meta property="og:description" content="반별 수업 안내와 예비고1 정규반 안내">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ukan.kr/piltop/">
+<meta name="theme-color" content="#173f38">
+<link rel="icon" href="/favicon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/fonts-archive/Paperlogy/Paperlogy.css">
+<style>
+:root{
+  --bg:#173f38; --bg2:#1d4a42; --line:rgba(255,255,255,.14);
+  --ink:#f4f1ea; --sub:rgba(244,241,234,.66); --mute:rgba(244,241,234,.42);
+  --card:#f4f1ea; --cink:#16231f; --csub:#5b6662; --accent:#c9b98f;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:'Pretendard',-apple-system,sans-serif;
+  line-height:1.55;word-break:keep-all;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+
+/* 머리 */
+header{padding:52px 0 34px;border-bottom:1px solid var(--line)}
+.brand{font-family:'Paperlogy',sans-serif;font-weight:800;font-size:15px;letter-spacing:.18em;color:var(--accent)}
+.brand i{display:inline-block;width:28px;height:1px;background:var(--accent);vertical-align:middle;margin-left:12px;opacity:.7}
+h1{font-family:'Paperlogy',sans-serif;font-weight:800;font-size:clamp(34px,8.4vw,56px);line-height:1.15;margin-top:18px;letter-spacing:-.01em}
+.lead{margin-top:14px;color:var(--sub);font-size:16px}
+
+/* 선생님 카드 */
+.sec-t{font-size:13px;letter-spacing:.14em;color:var(--mute);font-weight:600;margin:38px 0 16px}
+.cards{display:grid;gap:16px;grid-template-columns:1fr}
+.card{display:grid;grid-template-columns:118px 1fr;background:var(--card);color:var(--cink);
+  border-radius:18px;overflow:hidden;transition:transform .18s ease, box-shadow .18s ease}
+.card:active{transform:scale(.985)}
+.card .ph{background:#2a2a2a center/cover no-repeat;min-height:168px}
+.card .bd{padding:18px 18px 16px;display:flex;flex-direction:column}
+.tag{align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:.02em;padding:4px 9px;border-radius:999px;
+  background:#173f38;color:#f4f1ea}
+.tag.base{background:#e3ddcf;color:#3a4541}
+.nm{font-family:'Paperlogy',sans-serif;font-weight:700;font-size:22px;margin-top:10px;line-height:1.25}
+.nm small{font-family:'Pretendard',sans-serif;font-weight:500;font-size:14px;color:var(--csub);margin-left:4px}
+.lab{font-size:13px;color:var(--csub);margin-top:2px}
+.qt{font-size:14.5px;margin-top:10px;color:#2c3834;flex:1}
+.go{margin-top:12px;font-size:14px;font-weight:700;color:#173f38;display:flex;align-items:center;gap:6px}
+.go svg{width:16px;height:16px;transition:transform .18s}
+@media (hover:hover){
+  .card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(0,0,0,.28)}
+  .card:hover .go svg{transform:translateX(3px)}
+}
+@media (min-width:760px){
+  header{padding:76px 0 44px}
+  .cards{grid-template-columns:repeat(3,1fr);gap:20px}
+  .card{grid-template-columns:1fr;grid-template-rows:auto 1fr}
+  .card .ph{aspect-ratio:4/5;min-height:0}
+  .card .bd{padding:20px 20px 18px}
+}
+
+/* 공통 시스템 */
+.common{margin-top:44px;padding:26px 22px;border:1px solid var(--line);border-radius:18px;background:var(--bg2)}
+.common h2,.pre h2{font-family:'Paperlogy',sans-serif;font-weight:700;font-size:20px}
+.common p{color:var(--sub);font-size:14.5px;margin-top:6px}
+.chips{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:18px}
+.chip{border:1px solid var(--line);border-radius:12px;padding:12px 13px}
+.chip b{display:block;font-size:15px}
+.chip span{display:block;font-size:13px;color:var(--sub);margin-top:2px}
+@media (min-width:760px){.chips{grid-template-columns:repeat(4,1fr)}}
+
+/* 예비고1 */
+.pre{margin-top:16px;padding:26px 22px;border-radius:18px;background:var(--card);color:var(--cink)}
+.pre .k{font-size:12px;font-weight:700;letter-spacing:.12em;color:#8a7a4f}
+.pre h2{margin-top:6px}
+.rows{margin-top:16px;border-top:1px solid #ddd6c6}
+.row{display:grid;grid-template-columns:76px 1fr;gap:10px;padding:12px 0;border-bottom:1px solid #ddd6c6;font-size:14.5px}
+.row dt{color:var(--csub);font-weight:600}
+
+footer{margin:46px 0 0;padding:26px 0 calc(34px + env(safe-area-inset-bottom));border-top:1px solid var(--line);
+  color:var(--mute);font-size:13px}
+footer b{color:var(--sub);font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="brand">PILTOP<i></i></div>
+  <h1>필탑 고등수학과</h1>
+  <p class="lead">선생님마다 수업 안내 페이지가 따로 있어요.<br>카드를 눌러 반별 수업을 확인하세요.</p>
+</header>
+
+<div class="sec-t">TEACHERS</div>
+<div class="cards">
+
+  <a class="card" href="https://ukan.kr/intro/">
+    <div class="ph" style="background-image:url(img/yugang.jpg);background-position:50% 20%"></div>
+    <div class="bd">
+      <span class="tag">예비고1 심화반 · 고1~고3</span>
+      <div class="nm">박유강<small>선생님</small></div>
+      <div class="lab">수학은유강</div>
+      <p class="qt">개념에서 유형까지 끊기지 않게 잇는 루프 학습과 코어트레이닝 교재로 수업해요.</p>
+      <div class="go">수업 안내 보기<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></div>
+    </div>
+  </a>
+
+  <a class="card" href="https://dabumath.github.io/introduction/" target="_blank" rel="noopener">
+    <div class="ph" style="background-image:url(img/dabu.jpg);background-position:50% 25%"></div>
+    <div class="bd">
+      <span class="tag base">예비고1 기본반</span>
+      <div class="nm">송다부<small>선생님</small></div>
+      <div class="lab">다부매스</div>
+      <p class="qt">너희들의 어떤 노력이 헛되지 않도록.</p>
+      <div class="go">수업 안내 보기<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></div>
+    </div>
+  </a>
+
+  <a class="card" href="https://piltop-angj.pages.dev/" target="_blank" rel="noopener">
+    <div class="ph" style="background-image:url(img/gyujin.jpg);background-position:50% 20%"></div>
+    <div class="bd">
+      <span class="tag base">예비고1 기본반</span>
+      <div class="nm">안규진<small>선생님</small></div>
+      <div class="lab">규진T 고등 수학</div>
+      <p class="qt">오늘 할 일, 개념 영상, 공식 카드, 학습 상태를 우리 반 학습 홈에서 한 번에 봐요.</p>
+      <div class="go">수업 안내 보기<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></div>
+    </div>
+  </a>
+
+</div>
+
+<section class="common">
+  <h2>모든 반이 같이 돌아가는 시스템</h2>
+  <p>교재는 선생님별 시그니처 교재로, 관리 시스템은 고등수학과 전체가 함께 써요.</p>
+  <div class="chips">
+    <div class="chip"><b>리뷰테스트</b><span>지난 수업 바로 점검</span></div>
+    <div class="chip"><b>개별과제</b><span>학생별로 다른 과제</span></div>
+    <div class="chip"><b>주간고사</b><span>주말마다 실전 감각</span></div>
+    <div class="chip"><b>기출 수집</b><span>수도권 학교 매일 밤</span></div>
+  </div>
+</section>
+
+<section class="pre">
+  <div class="k">예비고1 정규반</div>
+  <h2>12월 1일 개강 · 공통수학1</h2>
+  <dl class="rows">
+    <div class="row"><dt>진도</dt><dd>12월~2월, 한 주에 한 단원씩 깊게</dd></div>
+    <div class="row"><dt>반 구성</dt><dd>심화반 화·목·토<br>기본반 월·수·금 또는 화·목·토</dd></div>
+    <div class="row"><dt>겨울방학</dt><dd>공통수학2 윈터특강 개강</dd></div>
+    <div class="row"><dt>반 배치</dt><dd>레벨테스트로 배치, 이후 자체 시험 성적으로 재배치</dd></div>
+  </dl>
+</section>
+
+<footer>
+  <b>필탑학원 고등수학과</b><br>
+  경기도 용인시 처인구 중부대로 1305, 3층
+</footer>
+
+</div>
+<script>window.goatcounter={path:function(){return location.pathname||"/"}}</script><script data-goatcounter="https://ukan8.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
